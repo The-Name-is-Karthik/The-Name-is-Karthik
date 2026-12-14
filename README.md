@@ -1,21 +1,26 @@
-<!-- <div align="center">
+
+
+
+
+
+
+ <div align="center">
 
 # Karthik Kalikivayi
-### GenAI Engineer · Agentic AI · RAG · Applied ML
 
-<p>
-  <a href="mailto:karthikkalikivayi2206@gmail.com">
-    <img src="https://img.shields.io/badge/Email-karthikkalikivayi2206%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/The-Name-is-Karthik">
-    <img src="https://img.shields.io/badge/GitHub-The--Name--is--Karthik-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/karthik-kalikivayi-34a669215">
-    <img src="https://img.shields.io/badge/LinkedIn-Karthik_Kalikivayi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+### GenAI Engineer · Agentic AI · RAG · Applied Machine Learning
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=900&lines=Building+production-grade+GenAI+systems;Agentic+workflows+%7C+RAG+pipelines+%7C+Applied+ML;FastAPI+%7C+Docker+%7C+AWS+%7C+Vector+Databases;Turning+0-to-1+ideas+into+working+AI+products" />
+Building intelligent systems, autonomous agents, and practical AI applications.
+
+<br/>
+
+<a href="mailto:karthikkalikivayi2206@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/The-Name-is-Karthik"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://linkedin.com/in/karthik-kalikivayi-34a669215"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+<br/><br/>
+
+**I turn ideas into working AI systems — from LLM-powered applications to the infrastructure that makes autonomous agents useful.**
 
 </div>
 
@@ -23,443 +28,130 @@
 
 ## About Me
 
-I’m a **2024 graduate from IIT Kanpur** with a background in **Physics**, currently focused on building **production-grade AI systems** across:
+I'm an AI engineer interested in building reliable, useful systems at the intersection of **Generative AI, Agentic Systems, Information Retrieval, and Machine Learning**.
 
-- **Generative AI**
-- **Agentic workflows**
-- **Retrieval-Augmented Generation (RAG)**
-- **Applied Machine Learning**
-- **Backend APIs and deployment**
+- Graduated with a **B.S. in Physics from IIT Kanpur**.
+- Build multi-agent applications, RAG pipelines, and autonomous coding agents.
+- Interested in the engineering behind AI systems: retrieval quality, evaluation, tool orchestration, reliability, and deployment.
+- Enjoy building things from scratch, experimenting with models, and turning research ideas into practical software.
 
-I like working on problems where the challenge is not just model performance, but **how the whole system behaves end to end**  reliability, control flow, retrieval quality, deployment, and observability.
+---
+
+## Featured Projects
+
+A few projects that represent what I enjoy building.
+
+### 01. ResearchPaL
+**Multi-Agent Academic Research Assistant**
+
+<a href="https://github.com/The-Name-is-Karthik/ResearchPaL"><img src="https://img.shields.io/badge/Explore_Project-181717?style=flat-square&logo=github" /></a>
+
+A multi-agent research assistant that helps users explore scientific literature and generate citation-grounded answers across research papers.
+
+- Built a **LangGraph multi-agent workflow** for intent routing, retrieval, reranking, and answer synthesis.
+- Implemented hybrid retrieval with dense vectors, **Reciprocal Rank Fusion (RRF)**, and Jina AI reranking.
+- Developed layout-aware PDF ingestion to preserve tables, figures, text, and reading order.
+- Added citation verification, asynchronous provider failover, and streaming responses.
+
+<sub>**Evaluation:** 0.556 F1 · 0.927 Context Recall · 646 ms median retrieval latency</sub>
+
+`Python` `LangGraph` `RAG` `FastAPI` `PostgreSQL` `pgvector` `Jina AI` `React` `Docker`
+
+---
+
+### 02. py-harness
+**Python Coding Agent Runtime**
+
+<a href="https://github.com/The-Name-is-Karthik/py-harness"><img src="https://img.shields.io/badge/Explore_Project-181717?style=flat-square&logo=github" /></a>
+
+A Python coding-agent runtime built from scratch, designed to execute tasks through LLMs, tools, and controlled execution workflows.
+
+- Implemented an asynchronous agent loop, persistent sessions, and model-provider abstraction.
+- Supports **OpenAI, Anthropic, Gemini, and NVIDIA NIM**.
+- Integrated shell execution, file operations, search, browser automation, and **Model Context Protocol (MCP)**.
+- Added approval workflows, execution safety modes, automated tests, and evaluation capabilities.
+
+`Python` `AsyncIO` `LLM APIs` `MCP` `Tool Calling` `Browser Automation`
+
+---
+
+### 03. Document Packet Intelligence
+**Resource-Efficient Document AI Pipeline**
+
+<a href="https://github.com/The-Name-is-Karthik/Document-Packet-Intelligence"><img src="https://img.shields.io/badge/Explore_Project-181717?style=flat-square&logo=github" /></a>
+
+A document intelligence pipeline that transforms mixed page streams into structured, searchable documents with evidence-backed retrieval.
+
+- Combined multilingual **MiniLM** embeddings and **MobileNetV3-Small** visual features into 388-dimensional page-pair representations.
+- Implemented document boundary detection using HistGradientBoosting, isotonic calibration, and Viterbi decoding.
+- Achieved **0.64 segmentation F1**, improving to **0.68** with optional Qwen-based boundary verification.
+- Built hybrid evidence retrieval using BM25, dense embeddings, Qdrant, and Reciprocal Rank Fusion.
+
+`Python` `MiniLM` `MobileNetV3` `Scikit-learn` `Qdrant` `BM25` `FastAPI` `Docker`
 
 ---
 
 ## Tech Stack
 
-<div align="center">
+**Languages**
 
-### Core
-<img src="https://skillicons.dev/icons?i=python,sql,bash,git,docker,aws,postgres,fastapi,pytorch,tensorflow" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-</div>
+**AI / Machine Learning**
 
-<div align="center">
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
-### GenAI / NLP / ML
-<img src="https://img.shields.io/badge/LangChain-111111?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LangGraph-0F766E?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Agentic_AI-9333EA?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Transformers-DC2626?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFB703?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-2563EB?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Vector_Databases-15803D?style=for-the-badge" />
-<img src="https://img.shields.io/badge/CatBoost-FACC15?style=for-the-badge&logoColor=black" />
-<img src="https://img.shields.io/badge/XGBoost-7F1D1D?style=for-the-badge" />
-<img src="https://img.shields.io/badge/scikit--learn-F97316?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/SHAP-F43F5E?style=for-the-badge" />
+**LLM & Agent Engineering**
 
-</div>
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-6C5CE7?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-5A45FF?style=flat-square)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7B61FF?style=flat-square)
 
----
-<div align="center">
-  
-## What I Build
+**Backend, Databases & Infrastructure**
 
-<table>
-<tr>
-<td width="50%">
-
-### Agentic AI Systems
-- LangGraph-based workflows
-- Tool use and control flow
-- Reliability and failure handling
-- Structured reasoning pipelines
-
-</td>
-<td width="50%">
-
-### RAG Applications
-- Multi-source ingestion
-- Embedding pipelines
-- Retrieval grounding
-- Citation-backed responses
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### Applied ML Systems
-- Imbalanced classification
-- Explainable ML pipelines
-- Evaluation and optimization
-- Production-oriented modeling
-
-</td>
-<td width="50%">
-
-### Backend + Deployment
-- FastAPI services
-- Dockerized workflows
-- AWS deployment
-- End-to-end AI infrastructure
-
-</td>
-</tr>
-</table>
-</div>
----
-
-## Featured Projects
-
-### Autonomous AML Intelligence System
-Production-style **AML investigation system** combining classical ML with LLM-based agentic reasoning.
-
-**What it does**
-- Detects suspicious patterns in financial transactions
-- Uses LLM agents to investigate flagged cases
-- Generates audit-ready reports for review workflows
-- Adds privacy and explainability layers for safer deployment
-
-**Key highlights**
-- Built on **9.5M+ transaction records**
-- Used **CatBoost** for highly imbalanced fraud detection
-- Designed **LangGraph** workflows for evidence gathering and report generation
-- Deployed with **FastAPI, Docker, and AWS**
-- Added **SHAP** for model explainability
-
-**Tech:** `Python` `CatBoost` `LangGraph` `Llama` `FastAPI` `Docker` `AWS` `SHAP`
-
----
-
-### Multi-Source RAG Engine
-A retrieval system that lets users query information across **PDFs, web pages, DOCX files, and YouTube transcripts**.
-
-**What it does**
-- Ingests multiple unstructured data formats
-- Creates semantic retrieval pipelines using embeddings
-- Returns grounded answers with citations
-- Supports conversational querying through a UI
-
-**Key highlights**
-- Built with **Sentence-Transformers + ChromaDB**
-- Used **LangChain** and **Gemini**
-- Reduced hallucinations using retrieval grounding
-- Added conversational memory and interactive querying
-
-**Tech:** `Python` `LangChain` `Gemini` `Sentence-Transformers` `ChromaDB` `Streamlit`
-
----
-
-### Autonomous Code Debugging Agent
-A closed-loop **LLM-powered debugging workflow** that detects, patches, and validates Python code issues.
-
-**What it does**
-- Runs buggy code in a controlled environment
-- Detects syntax, runtime, and logic errors
-- Generates patches automatically
-- Re-validates code after fixes
-
-**Key highlights**
-- Designed a loop: **Execute → Parse → Patch → Validate**
-- Added sandboxed execution for reproducibility
-- Built a debugging UI with logs and diff visualization
-
-**Tech:** `Python` `Gemini` `Docker` `Streamlit` `Agentic Workflows`
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
 ## Achievements
 
-- **Top 10 Finalist** SARCathon, PAN-IIT AI Hackathon, IIT Bombay
-- Built a **multilingual RAG-based FAQ system** under time-constrained hackathon settings
-- Interested in building AI systems that balance **speed, reliability, and practical utility**
+- **Top 10 Finalist — SARCathon 2025 (PAN-IIT AI Hackathon)**  
+  Built a multilingual semantic FAQ system using Sentence Transformers, Pinecone, and FastAPI. Selected among the top 10 teams from 300+ participants.
+
+- **Google Cloud Study Jam**  
+  Hands-on training in Google Cloud fundamentals, Generative AI, and cloud deployment.
 
 ---
 
-## Current Focus
+## Currently Interested In
 
-- Reliable **agentic AI systems**
-- Better **retrieval quality** for RAG
-- Production-ready **LLM application design**
-- AI systems that are **observable, controllable, and deployable**
+- Building reliable autonomous agents and coding-agent runtimes.
+- Improving RAG evaluation, retrieval quality, and document understanding.
+- Exploring efficient multimodal and agentic AI architectures.
+- Turning experimental AI workflows into robust, deployable systems.
 
 ---
-
-## GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=The-Name-is-Karthik&show_icons=true&hide_border=true&rank_icon=github" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=The-Name-is-Karthik&layout=compact&hide_border=true" />
+### Let's Build Something Interesting.
+
+**Open to connecting with people working on GenAI, LLM infrastructure, and Agentic AI.**
+
+<a href="mailto:karthikkalikivayi2206@gmail.com">Get in touch</a>
 
 </div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=The-Name-is-Karthik&hide_border=true" />
-
-</div>
-
----
-
-## Connect With Me
-
-- **Email:** karthikkalikivayi2206@gmail.com
-- **LinkedIn:** [linkedin.com/in/karthik-kalikivayi-34a669215](https://linkedin.com/in/karthik-kalikivayi-34a669215)
-- **GitHub:** [github.com/The-Name-is-Karthik](https://github.com/The-Name-is-Karthik)
-
----
-
-<div align="center">
-
-### Open to opportunities in
-**Generative AI · Applied ML · NLP · LLM Engineering · AI Backend Systems**
-
-</div> -->
-
-
-
-<div align="center">
-
-# Karthik Kalikivayi
-### GenAI Engineer · Agentic AI · RAG · Applied ML
-
-<p>
-  <a href="mailto:karthikkalikivayi2206@gmail.com">
-    <img src="https://img.shields.io/badge/Email-karthikkalikivayi2206%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/The-Name-is-Karthik">
-    <img src="https://img.shields.io/badge/GitHub-The--Name--is--Karthik-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/karthik-kalikivayi-34a669215">
-    <img src="https://img.shields.io/badge/LinkedIn-Karthik_Kalikivayi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=900&lines=Building+production-grade+GenAI+systems;Agentic+workflows+%7C+RAG+pipelines+%7C+Applied+ML;FastAPI+%7C+Docker+%7C+AWS+%7C+Vector+Databases;Turning+0-to-1+ideas+into+working+AI+products" />
-
-</div>
-
----
-
-## About Me
-
-I’m a **2024 graduate from IIT Kanpur** with a background in **Physics**, currently focused on building **production-grade AI systems** across:
-
-- **Generative AI**
-- **Agentic workflows**
-- **Retrieval-Augmented Generation (RAG)**
-- **Applied Machine Learning**
-- **Backend APIs and deployment**
-
-I like working on problems where the challenge is not just model performance, but **how the whole system behaves end to end** — reliability, control flow, retrieval quality, deployment, and observability.
-
----
-
-## Tech Stack
-
-<div align="center">
-
-### Core
-<img src="https://skillicons.dev/icons?i=python,sql,bash,git,docker,aws,postgres,fastapi,pytorch,tensorflow" />
-
-</div>
-
-<div align="center">
-
-### GenAI / NLP / ML
-<img src="https://img.shields.io/badge/LangChain-111111?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LangGraph-0F766E?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Agentic_AI-9333EA?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Transformers-DC2626?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFB703?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-2563EB?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Vector_Databases-15803D?style=for-the-badge" />
-<img src="https://img.shields.io/badge/CatBoost-FACC15?style=for-the-badge&logoColor=black" />
-<img src="https://img.shields.io/badge/XGBoost-7F1D1D?style=for-the-badge" />
-<img src="https://img.shields.io/badge/scikit--learn-F97316?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/SHAP-F43F5E?style=for-the-badge" />
-
-</div>
-
----
-<div align="center">
-  
-## What I Build
-
-<table>
-<tr>
-<td width="50%">
-
-### Agentic AI Systems
-- LangGraph-based workflows
-- Tool use and control flow
-- Reliability and failure handling
-- Structured reasoning pipelines
-
-</td>
-<td width="50%">
-
-### RAG Applications
-- Multi-source ingestion
-- Embedding pipelines
-- Retrieval grounding
-- Citation-backed responses
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### Applied ML Systems
-- Imbalanced classification
-- Explainable ML pipelines
-- Evaluation and optimization
-- Production-oriented modeling
-
-</td>
-<td width="50%">
-
-### Backend + Deployment
-- FastAPI services
-- Dockerized workflows
-- AWS deployment
-- End-to-end AI infrastructure
-
-</td>
-</tr>
-</table>
-</div>
----
-
-## Featured Projects
-
-### ResearchPaL — Multi-Agent Academic RAG Assistant
-A multi-agent, layout-aware academic RAG assistant for parsing, indexing, and conversing with multi-modal research papers.
-
-**What it does**
-- Parses complex scientific papers extracting text, CSV tables, and PNG figures
-- Executes hybrid vector & keyword retrieval with Reciprocal Rank Fusion (RRF) and Jina reranking
-- Streams grounded answers via SSE with interactive, page-level citation verification
-- Supports multi-PDF literature synthesis across multiple selected documents
-
-**Key highlights**
-- Designed a **4-node LangGraph state machine** (Intent Router → Hybrid Retriever → Jina Reranker → Response Generator)
-- Achieved **0.556 F1-Score** and **99.1% Context Recall** across benchmark academic papers
-- Built layout-aware parsing using **PyMuPDF** & **Adobe PDF Extract API** with **semantic sentence chunking**
-- Engineered high-performance backend with **Supabase (pgvector)** delivering sub-second retrieval (**646ms P50 latency**) and automated **Groq Vision failover**
-
-**Tech:** `Python` `LangGraph` `FastAPI` `React` `Supabase` `Jina AI` `Gemini` `Groq`
-
----
-
-### Autonomous AML Intelligence System
-Production-style **AML investigation system** combining classical ML with LLM-based agentic reasoning.
-
-**What it does**
-- Detects suspicious patterns in financial transactions
-- Uses LLM agents to investigate flagged cases
-- Generates audit-ready reports for review workflows
-- Adds privacy and explainability layers for safer deployment
-
-**Key highlights**
-- Built on **9.5M+ transaction records**
-- Used **CatBoost** for highly imbalanced fraud detection
-- Designed **LangGraph** workflows for evidence gathering and report generation
-- Deployed with **FastAPI, Docker, and AWS**
-- Added **SHAP** for model explainability
-
-**Tech:** `Python` `CatBoost` `LangGraph` `Llama` `FastAPI` `Docker` `AWS` `SHAP`
-
----
-
-### Multi-Source RAG Engine
-A retrieval system that lets users query information across **PDFs, web pages, DOCX files, and YouTube transcripts**.
-
-**What it does**
-- Ingests multiple unstructured data formats
-- Creates semantic retrieval pipelines using embeddings
-- Returns grounded answers with citations
-- Supports conversational querying through a UI
-
-**Key highlights**
-- Built with **Sentence-Transformers + ChromaDB**
-- Used **LangChain** and **Gemini**
-- Reduced hallucinations using retrieval grounding
-- Added conversational memory and interactive querying
-
-**Tech:** `Python` `LangChain` `Gemini` `Sentence-Transformers` `ChromaDB` `Streamlit`
-
----
-
-### Autonomous Code Debugging Agent
-A closed-loop **LLM-powered debugging workflow** that detects, patches, and validates Python code issues.
-
-**What it does**
-- Runs buggy code in a controlled environment
-- Detects syntax, runtime, and logic errors
-- Generates patches automatically
-- Re-validates code after fixes
-
-**Key highlights**
-- Designed a loop: **Execute → Parse → Patch → Validate**
-- Added sandboxed execution for reproducibility
-- Built a debugging UI with logs and diff visualization
-
-**Tech:** `Python` `Gemini` `Docker` `Streamlit` `Agentic Workflows`
-
----
-
-## Achievements
-
-- **Top 10 Finalist** SARCathon, PAN-IIT AI Hackathon, IIT Bombay
-- Built a **multilingual RAG-based FAQ system** under time-constrained hackathon settings
-- Interested in building AI systems that balance **speed, reliability, and practical utility**
-
----
-
-## Current Focus
-
-- Reliable **agentic AI systems**
-- Better **retrieval quality** for RAG
-- Production-ready **LLM application design**
-- AI systems that are **observable, controllable, and deployable**
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=The-Name-is-Karthik&show_icons=true&hide_border=true&rank_icon=github" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=The-Name-is-Karthik&layout=compact&hide_border=true" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=The-Name-is-Karthik&hide_border=true" />
-
-</div>
-
----
-
-## Connect With Me
-
-- **Email:** karthikkalikivayi2206@gmail.com
-- **LinkedIn:** [linkedin.com/in/karthik-kalikivayi-34a669215](https://linkedin.com/in/karthik-kalikivayi-34a669215)
-- **GitHub:** [github.com/The-Name-is-Karthik](https://github.com/The-Name-is-Karthik)
-
----
-
-<div align="center">
-
-### Open to opportunities in
-**Generative AI · Applied ML · NLP · LLM Engineering · AI Backend Systems**
-
-</div>
-
