@@ -75,7 +75,7 @@ A Python coding-agent runtime built from scratch, designed to execute tasks thro
 
 ---
 
-###03. slate
+### 03. slate
 **AI Video Planning & Production Studio**
 
 <a href="https://github.com/The-Name-is-Karthik/Slate"><img src="https://img.shields.io/badge/Explore_Project-181717?style=flat-square&logo=github" /></a>
