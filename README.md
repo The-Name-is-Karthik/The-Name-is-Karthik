@@ -75,7 +75,23 @@ A Python coding-agent runtime built from scratch, designed to execute tasks thro
 
 ---
 
-### 03. Document Packet Intelligence
+###03. slate
+**AI Video Planning & Production Studio**
+
+<a href="https://github.com/The-Name-is-Karthik/Slate"><img src="https://img.shields.io/badge/Explore_Project-181717?style=flat-square&logo=github" /></a>
+
+A full-stack video production workspace powered by a human-in-the-loop LangGraph workflow, moving creators from trending topics to scripts, titles, and thumbnails.
+
+- Built a **6-stage stateful LangGraph** pipeline with **PostgreSQL** checkpointing for stage-level feedback and resume.
+- Offloaded LLM research and image-generation jobs to asynchronous **Celery + Redis workers** across **3 Dockerized services**.
+- Added atomic SQL quota tracking (reserve -> record -> release) and Supabase Storage for media asset management.
+- Developed a Next.js 15 / React 19 workspace with 5+ standalone creator tools, 7 pytest suites, and GitHub Actions CI.
+
+`Next.js` `FastAPI` `LangGraph` `Celery` `Redis` `Supabase`
+
+
+---
+### 04. Document Packet Intelligence
 **Resource-Efficient Document AI Pipeline**
 
 <a href="https://github.com/The-Name-is-Karthik/Document-Packet-Intelligence"><img src="https://img.shields.io/badge/Explore_Project-181717?style=flat-square&logo=github" /></a>
